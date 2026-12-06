@@ -1,0 +1,18 @@
+tabel,komoditas,2018,2019,2020,2021,2022,2023,2024,2025
+populasi_ternak,Babi,0.999,1.035,0.892,0.942,0.94,0.629,0.86,1.034
+populasi_ternak,Domba,1.027,1.013,0.983,0.892,0.899,0.31,2.073,1.013
+populasi_ternak,Kambing,1.005,1.009,1.012,1.011,0.982,0.774,1.074,1.025
+populasi_ternak,Kerbau,0.677,1.268,1.018,0.99,0.952,0.416,1.612,1.034
+populasi_ternak,Kuda,0.924,0.991,1.025,0.995,0.961,0.19,1.999,1.017
+populasi_ternak,Sapi Perah,1.077,0.971,1.005,1.025,0.871,0.915,1.057,1.018
+populasi_ternak,Sapi Potong,1.0,1.03,1.03,1.031,0.979,0.615,1.225,1.021
+populasi_unggas,Ayam Buras,1.004,1.003,1.012,1.003,1.007,0.321,1.708,1.011
+populasi_unggas,Ayam Ras Pedaging,1.073,1.009,0.921,0.991,1.078,1.024,1.005,1.037
+populasi_unggas,Ayam Ras Petelur,0.864,1.04,1.026,1.119,0.982,1.081,1.013,1.026
+populasi_unggas,Itik dan Itik Manila,1.035,0.961,0.988,1.0,1.003,0.589,1.313,1.033
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,1.074,1.025,0.921,0.99,1.182,1.062,0.977,1.04
+produksi_daging_sapi,Daging Sapi,1.024,1.014,0.898,1.076,1.023,1.009,0.934,1.062
+produksi_telur_susu,Susu Sapi Perah,1.025,0.993,1.003,0.999,0.871,0.955,1.028,1.015
+produksi_telur_susu,Telur Ayam Buras,0.961,1.162,1.455,1.027,1.056,0.552,1.272,0.999
+produksi_telur_susu,Telur Ayam Ras Petelur,1.01,1.015,1.082,1.003,1.082,1.096,1.003,1.029
+produksi_telur_susu,Telur Itik,1.013,0.959,1.078,1.087,1.014,0.654,1.226,1.035

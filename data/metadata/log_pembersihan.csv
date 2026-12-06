@@ -1,0 +1,13 @@
+tingkat,tabel,komoditas,provinsi,tahun,nilai_asli,tindakan,alasan
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2019,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2020,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2021,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2022,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2023,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,Papua Barat Daya,2023,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,Papua Selatan,2023,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,Papua Tengah,2023,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,Papua Pegunungan,2023,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2024,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+provinsi,produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,DKI Jakarta,2025,0,nilai 0 dikosongkan (status nol_dicurigai),provinsi yang sama memiliki angka > 0 di tahun lain
+nasional,produksi_telur_susu,Susu Sapi Perah,INDONESIA,2021,1892776.33606,diganti jumlah provinsi = 946388.17,total BPS selisih 50.00% dari jumlah provinsi tanpa sel NA

@@ -1,0 +1,154 @@
+tabel,kelompok,komoditas,tahun,nilai,satuan,sumber_nilai,total_bps,jumlah_provinsi,selisih_persen,sel_terisi,sel_na,angka_sementara,periode_metode,segmen_seri,terdampak_st2023
+populasi_ternak,Populasi Ternak,Babi,2017,8260995.0,ekor,total_bps (cocok dengan jumlah provinsi),8260995.0,8260995.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2018,8254108.0,ekor,total_bps (cocok dengan jumlah provinsi),8254108.0,8254108.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2019,8541761.0,ekor,total_bps (cocok dengan jumlah provinsi),8541761.0,8541761.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2020,7622724.0,ekor,total_bps (cocok dengan jumlah provinsi),7622724.0,7622724.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2021,7178088.0,ekor,total_bps (cocok dengan jumlah provinsi),7178088.0,7178088.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2022,6748614.0,ekor,total_bps (cocok dengan jumlah provinsi),6748614.0,6748614.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2023,4245835.0,ekor,total_bps (memuat unit NA),4245835.0,1408019.0,66.83764206569496,24,14,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2024,3650379.0,ekor,total_bps (cocok dengan jumlah provinsi),3650379.0,3650379.0,0.0,37,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Babi,2025,3773607.0,ekor,total_bps (cocok dengan jumlah provinsi),3773607.0,3773607.0,0.0,37,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2017,17142498.0,ekor,total_bps (cocok dengan jumlah provinsi),17142498.0,17142498.0,0.0,28,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2018,17611392.0,ekor,total_bps (cocok dengan jumlah provinsi),17611392.0,17611392.0,0.0,28,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2019,17833732.0,ekor,total_bps (cocok dengan jumlah provinsi),17833732.0,17833732.0,0.0,27,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2020,17523689.0,ekor,total_bps (cocok dengan jumlah provinsi),17523689.0,17523689.0,0.0,27,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2021,15636251.0,ekor,total_bps (cocok dengan jumlah provinsi),15636251.0,15636251.0,0.0,26,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2022,14063214.0,ekor,total_bps (cocok dengan jumlah provinsi),14063214.0,14063214.0,0.0,26,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2023,4358322.0,ekor,total_bps (memuat unit NA),4358322.0,1631234.0,62.571971506465104,18,14,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2024,9034816.0,ekor,total_bps (cocok dengan jumlah provinsi),9034816.0,9034816.0,0.0,28,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Domba,2025,9148928.0,ekor,total_bps (cocok dengan jumlah provinsi),9148928.0,9148928.0,0.0,27,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2017,18208017.0,ekor,total_bps (cocok dengan jumlah provinsi),18208017.0,18208017.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2018,18306476.0,ekor,total_bps (cocok dengan jumlah provinsi),18306476.0,18306476.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2019,18463115.0,ekor,total_bps (cocok dengan jumlah provinsi),18463115.0,18463115.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2020,18689711.0,ekor,total_bps (cocok dengan jumlah provinsi),18689711.0,18689711.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2021,18904347.0,ekor,total_bps (cocok dengan jumlah provinsi),18904347.0,18904347.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2022,18560835.0,ekor,total_bps (cocok dengan jumlah provinsi),18560835.0,18560835.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2023,14374014.0,ekor,total_bps (memuat unit NA),14374014.0,3806120.0,73.52082723726302,18,20,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2024,15438852.0,ekor,total_bps (cocok dengan jumlah provinsi),15438852.0,15438852.0,0.0,38,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kambing,2025,15824305.0,ekor,total_bps (cocok dengan jumlah provinsi),15824305.0,15824305.0,0.0,38,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2017,1321904.0,ekor,total_bps (cocok dengan jumlah provinsi),1321904.0,1321904.0,0.0,32,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2018,894278.0,ekor,total_bps (cocok dengan jumlah provinsi),894278.0,894278.0,0.0,32,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2019,1133815.0,ekor,total_bps (cocok dengan jumlah provinsi),1133815.0,1133815.0,0.0,32,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2020,1154226.0,ekor,total_bps (cocok dengan jumlah provinsi),1154226.0,1154226.0,0.0,31,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2021,1143189.0,ekor,total_bps (cocok dengan jumlah provinsi),1143189.0,1143189.0,0.0,31,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2022,1088483.0,ekor,total_bps (cocok dengan jumlah provinsi),1088483.0,1088483.0,0.0,31,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2023,453258.0,ekor,total_bps (cocok dengan jumlah provinsi),453258.0,453258.0,0.0,35,0,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2024,730840.0,ekor,total_bps (cocok dengan jumlah provinsi),730840.0,730840.0,0.0,34,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kerbau,2025,755468.0,ekor,total_bps (cocok dengan jumlah provinsi),755468.0,755468.0,0.0,34,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2017,409122.0,ekor,total_bps (cocok dengan jumlah provinsi),409122.0,409122.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2018,377929.0,ekor,total_bps (cocok dengan jumlah provinsi),377929.0,377929.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2019,374566.0,ekor,total_bps (cocok dengan jumlah provinsi),374566.0,374566.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2020,384109.0,ekor,total_bps (cocok dengan jumlah provinsi),384109.0,384109.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2021,382014.0,ekor,total_bps (cocok dengan jumlah provinsi),382014.0,382014.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2022,367302.0,ekor,total_bps (cocok dengan jumlah provinsi),367302.0,367302.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2023,69868.0,ekor,total_bps (memuat unit NA),69868.0,5163.0,92.610350947501,20,18,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2024,139680.0,ekor,total_bps (cocok dengan jumlah provinsi),139680.0,139680.0,0.0,35,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Kuda,2025,142023.0,ekor,total_bps (cocok dengan jumlah provinsi),142023.0,142023.0,0.0,35,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2017,540441.0,ekor,total_bps (cocok dengan jumlah provinsi),540441.0,540441.0,0.0,27,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2018,581822.0,ekor,total_bps (cocok dengan jumlah provinsi),581822.0,581822.0,0.0,26,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2019,565001.0,ekor,total_bps (cocok dengan jumlah provinsi),565001.0,565001.0,0.0,28,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2020,568000.0,ekor,total_bps (cocok dengan jumlah provinsi),568000.0,568000.0,0.0,27,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2021,582169.0,ekor,total_bps (cocok dengan jumlah provinsi),582169.0,582169.0,0.0,26,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2022,507075.0,ekor,total_bps (cocok dengan jumlah provinsi),507075.0,507075.0,0.0,25,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2023,464021.0,ekor,total_bps (cocok dengan jumlah provinsi),464021.0,464021.0,0.0,22,0,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2024,490592.0,ekor,total_bps (cocok dengan jumlah provinsi),490592.0,490592.0,0.0,22,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Perah,2025,499360.0,ekor,total_bps (cocok dengan jumlah provinsi),499360.0,499360.0,0.0,22,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2017,16429102.0,ekor,total_bps (cocok dengan jumlah provinsi),16429102.0,16429102.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2018,16432945.0,ekor,total_bps (cocok dengan jumlah provinsi),16432945.0,16432945.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2019,16930025.0,ekor,total_bps (cocok dengan jumlah provinsi),16930025.0,16930025.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2020,17440393.0,ekor,total_bps (cocok dengan jumlah provinsi),17440393.0,17440393.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2021,17977214.0,ekor,total_bps (cocok dengan jumlah provinsi),17977214.0,17977214.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2022,17602538.0,ekor,total_bps (cocok dengan jumlah provinsi),17602538.0,17602538.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2023,10828733.0,ekor,total_bps (cocok dengan jumlah provinsi),10828733.0,10828733.0,0.0,38,0,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2024,13268492.0,ekor,total_bps (cocok dengan jumlah provinsi),13268492.0,13268492.0,0.0,38,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_ternak,Populasi Ternak,Sapi Potong,2025,13549850.0,ekor,total_bps (cocok dengan jumlah provinsi),13549850.0,13549850.0,0.0,38,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2017,299701400.0,ekor,total_bps (cocok dengan jumlah provinsi),299701400.0,299701400.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2018,300977882.0,ekor,total_bps (cocok dengan jumlah provinsi),300977882.0,300977882.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2019,301761386.0,ekor,total_bps (cocok dengan jumlah provinsi),301761386.0,301761386.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2020,305444937.0,ekor,total_bps (cocok dengan jumlah provinsi),305444937.0,305444937.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2021,306391596.0,ekor,total_bps (cocok dengan jumlah provinsi),306391596.0,306391596.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2022,308601685.0,ekor,total_bps (cocok dengan jumlah provinsi),308601685.0,308601685.0,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2023,99047639.0,ekor,total_bps (memuat unit NA),99047639.0,1890389.0,98.09143456715813,7,31,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2024,169202953.0,ekor,total_bps (cocok dengan jumlah provinsi),169202953.0,169202953.0,0.0,37,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Buras,2025,171085467.0,ekor,total_bps (cocok dengan jumlah provinsi),171085467.0,171085467.0,0.0,37,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2017,2922538814.0,ekor,total_bps (cocok dengan jumlah provinsi),2922538814.0,2922538814.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2018,3136791758.0,ekor,total_bps (cocok dengan jumlah provinsi),3136791758.0,3136791758.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2019,3165123497.0,ekor,total_bps (cocok dengan jumlah provinsi),3165123497.0,3165123497.0,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2020,2915536631.0,ekor,total_bps (cocok dengan jumlah provinsi),2915536631.0,2915536631.0,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2021,2889207954.0,ekor,total_bps (cocok dengan jumlah provinsi),2889207954.0,2889207954.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2022,3114027615.0,ekor,total_bps (cocok dengan jumlah provinsi),3114027615.0,3114027615.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2023,3189381779.0,ekor,total_bps (cocok dengan jumlah provinsi),3189381779.0,3189381779.0,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2024,3205416538.0,ekor,total_bps (cocok dengan jumlah provinsi),3205416538.0,3205416538.0,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Pedaging,2025,3323003798.0,ekor,total_bps (cocok dengan jumlah provinsi),3323003798.0,3323003798.0,0.0,37,0,True,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2017,374777578.0,ekor,total_bps (cocok dengan jumlah provinsi),374777578.0,374777578.0,0.0,31,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2018,323645832.0,ekor,total_bps (cocok dengan jumlah provinsi),323645832.0,323645832.0,0.0,31,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2019,336447044.0,ekor,total_bps (cocok dengan jumlah provinsi),336447044.0,336447044.0,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2020,345086862.0,ekor,total_bps (cocok dengan jumlah provinsi),345086862.0,345086862.0,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2021,386125709.0,ekor,total_bps (cocok dengan jumlah provinsi),386125709.0,386125709.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2022,379279968.0,ekor,total_bps (cocok dengan jumlah provinsi),379279968.0,379279968.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2023,410168774.0,ekor,total_bps (cocok dengan jumlah provinsi),410168774.0,410168774.0,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2024,415330469.0,ekor,total_bps (cocok dengan jumlah provinsi),415330469.0,415330469.0,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Ayam Ras Petelur,2025,426122209.0,ekor,total_bps (cocok dengan jumlah provinsi),426122209.0,426122209.0,0.0,37,0,True,pasca_ST2023,Kontinu 2017–2025,False
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2017,57557451.0,ekor,total_bps (cocok dengan jumlah provinsi),57557451.0,57557451.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2018,59551713.0,ekor,total_bps (cocok dengan jumlah provinsi),59551713.0,59551713.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2019,57229088.0,ekor,total_bps (cocok dengan jumlah provinsi),57229088.0,57229088.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2020,56569977.0,ekor,total_bps (cocok dengan jumlah provinsi),56569977.0,56569977.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2021,56569983.0,ekor,total_bps (cocok dengan jumlah provinsi),56569983.0,56569983.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2022,56728470.0,ekor,total_bps (cocok dengan jumlah provinsi),56728470.0,56728470.0,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2023,33436633.0,ekor,total_bps (memuat unit NA),33436633.0,1344477.0,95.97902994598769,13,25,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2024,43902070.0,ekor,total_bps (cocok dengan jumlah provinsi),43902070.0,43902070.0,0.0,38,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+populasi_unggas,Populasi Unggas,Itik dan Itik Manila,2025,45330236.0,ekor,total_bps (cocok dengan jumlah provinsi),45330236.0,45330236.0,0.0,38,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2017,3175853.0,ton,total_bps (cocok dengan jumlah provinsi),3175853.0,3175853.02,-6.297520703453986e-07,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2018,3409558.0,ton,total_bps (cocok dengan jumlah provinsi),3409558.0,3409558.0,0.0,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2019,3495090.53,ton,total_bps (cocok dengan jumlah provinsi),3495090.53,3495090.53,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2020,3219117.0,ton,total_bps (cocok dengan jumlah provinsi),3219117.0,3219116.97,9.319325701771334e-07,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2021,3185698.48,ton,total_bps (cocok dengan jumlah provinsi),3185698.48,3185698.48,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2022,3765573.09,ton,total_bps (cocok dengan jumlah provinsi),3765573.09,3765573.1,-2.6556383326352776e-07,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2023,3997652.7,ton,total_bps (cocok dengan jumlah provinsi),3997652.7,3997682.6999999997,-0.0007504403771626869,33,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2024,3905397.45,ton,total_bps (cocok dengan jumlah provinsi),3905397.45,3905397.45,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_daging_ayam_ras_pedaging,Produksi Daging,Daging Ayam Ras Pedaging,2025,4061174.27,ton,total_bps (cocok dengan jumlah provinsi),4061174.27,4061174.27,0.0,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2017,486319.65,ton,total_bps (cocok dengan jumlah provinsi),486319.65,486319.65,0.0,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2018,497971.7,ton,total_bps (cocok dengan jumlah provinsi),497971.7,497971.73,-6.024438732107069e-06,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2019,504802.29,ton,total_bps (cocok dengan jumlah provinsi),504802.29,504802.31,-3.961947165221151e-06,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2020,453418.44,ton,total_bps (cocok dengan jumlah provinsi),453418.44,453418.45,-2.205468310753578e-06,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2021,487802.21,ton,total_bps (cocok dengan jumlah provinsi),487802.21,487802.2,2.0500112144455487e-06,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2022,498923.14,ton,total_bps (cocok dengan jumlah provinsi),498923.14,498923.17,-6.012950205062049e-06,34,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2023,503506.8,ton,total_bps (cocok dengan jumlah provinsi),503506.8,503506.6,3.972140992170146e-05,38,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2024,470209.73,ton,total_bps (cocok dengan jumlah provinsi),470209.73,470209.73,0.0,38,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_daging_sapi,Produksi Daging,Daging Sapi,2025,499149.96,ton,total_bps (cocok dengan jumlah provinsi),499149.96,499149.97,-2.0034059405925954e-06,38,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2017,928108.132,ton,total_bps (cocok dengan jumlah provinsi),928108.132,928108.132,0.0,22,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2018,951003.953,ton,total_bps (cocok dengan jumlah provinsi),951003.953,951003.9530000001,-1.2241307878867967e-14,23,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2019,944537.079,ton,total_bps (cocok dengan jumlah provinsi),944537.079,944537.079,0.0,23,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2020,946912.8080000001,ton,total_bps (cocok dengan jumlah provinsi),946912.8080000001,946912.808,1.229419655573344e-14,24,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2021,946388.16803,ton,jumlah_provinsi (total BPS tidak konsisten),1892776.33606,946388.16803,50.0,18,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2022,824273.18427,ton,total_bps (cocok dengan jumlah provinsi),824273.18427,824273.1842700001,-1.4123390648700476e-14,21,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2023,787374.38207,ton,total_bps (cocok dengan jumlah provinsi),787374.38207,787374.38207,0.0,16,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2024,809038.73105,ton,total_bps (cocok dengan jumlah provinsi),809038.73105,809038.7310500001,-1.4389338527198417e-14,17,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Susu,Susu Sapi Perah,2025,820874.8197100001,ton,total_bps (cocok dengan jumlah provinsi),820874.8197100001,820874.81971,1.4181860501953537e-14,17,0,True,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2017,221000.276,ton,total_bps (cocok dengan jumlah provinsi),221000.276,221000.276,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2018,212341.846,ton,total_bps (cocok dengan jumlah provinsi),212341.846,212341.846,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2019,246691.744,ton,total_bps (cocok dengan jumlah provinsi),246691.744,246691.744,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2020,358861.509,ton,total_bps (cocok dengan jumlah provinsi),358861.509,358861.509,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2021,368696.46548,ton,total_bps (cocok dengan jumlah provinsi),368696.46548,368696.46548,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2022,389271.75836000004,ton,total_bps (cocok dengan jumlah provinsi),389271.75836000004,389271.75836000004,0.0,33,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2023,214727.11102,ton,total_bps (cocok dengan jumlah provinsi),214727.11102,214727.11102,0.0,37,0,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2024,273089.76967,ton,total_bps (cocok dengan jumlah provinsi),273089.76967,273089.76867,3.661799526573933e-07,37,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Buras,2025,272903.28844,ton,total_bps (cocok dengan jumlah provinsi),272903.28844,272903.28644,7.328603440479601e-07,37,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2017,4632834.099,ton,total_bps (cocok dengan jumlah provinsi),4632834.099,4632834.099,0.0,31,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2018,4680785.523,ton,total_bps (cocok dengan jumlah provinsi),4680785.523,4680785.523,0.0,31,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2019,4752775.171,ton,total_bps (cocok dengan jumlah provinsi),4752775.171,4752775.171,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2020,5140164.600000001,ton,total_bps (cocok dengan jumlah provinsi),5140164.600000001,5140164.600000001,0.0,32,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2021,5155997.648,ton,total_bps (cocok dengan jumlah provinsi),5155997.648,5155997.64799,1.9394133136436203e-10,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2022,5579246.0,ton,total_bps (cocok dengan jumlah provinsi),5579246.0,5579246.0,0.0,33,0,False,pra_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2023,6116074.71498,ton,total_bps (cocok dengan jumlah provinsi),6116074.71498,6116074.70899,9.793862549907438e-08,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2024,6134538.992149999,ton,total_bps (cocok dengan jumlah provinsi),6134538.992149999,6134538.99015,3.2602277026232136e-08,37,0,False,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Ayam Ras Petelur,2025,6313544.839930001,ton,total_bps (cocok dengan jumlah provinsi),6313544.839930001,6313544.83993,1.4751183340384802e-14,37,0,True,pasca_ST2023,Kontinu 2017–2025,False
+produksi_telur_susu,Produksi Telur,Telur Itik,2017,302696.115,ton,total_bps (cocok dengan jumlah provinsi),302696.115,302696.11500000005,-1.9229735047464155e-14,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2018,306535.911,ton,total_bps (cocok dengan jumlah provinsi),306535.911,306535.911,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2019,294013.174,ton,total_bps (cocok dengan jumlah provinsi),294013.174,294013.174,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2020,316950.525,ton,total_bps (cocok dengan jumlah provinsi),316950.525,316950.525,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2021,344470.11925,ton,total_bps (cocok dengan jumlah provinsi),344470.11925,344470.11925,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2022,349356.20519,ton,total_bps (cocok dengan jumlah provinsi),349356.20519,349356.20519,0.0,34,0,False,pra_ST2023,A: 2017–2022 (sebelum ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2023,228516.74727000002,ton,total_bps (cocok dengan jumlah provinsi),228516.74727000002,228516.74727000002,0.0,38,0,False,pasca_ST2023,B: 2023 (hasil ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2024,280163.99674000003,ton,total_bps (cocok dengan jumlah provinsi),280163.99674000003,280164.00274,-2.141602798276243e-06,38,0,False,pasca_ST2023,C: 2024–2025 (setelah ST2023),True
+produksi_telur_susu,Produksi Telur,Telur Itik,2025,290002.08638,ton,total_bps (cocok dengan jumlah provinsi),290002.08638,290002.09138,-1.7241255285677276e-06,38,0,True,pasca_ST2023,C: 2024–2025 (setelah ST2023),True

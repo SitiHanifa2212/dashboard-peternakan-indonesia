@@ -1,0 +1,5 @@
+tabel,tahun,file,satuan_di_nama_file,satuan_di_header
+populasi_ternak,2020,"Populasi Ternak Menurut Provinsi dan Jenis Ternak (ribu ekor), 2020.xlsx",ribu ekor,ekor
+populasi_unggas,2020,"Populasi Unggas Menurut Provinsi dan Jenis Unggas (ribu ekor), 2020.xlsx",ribu ekor,ekor
+produksi_telur_susu,2020,"Produksi Telur Unggas dan Susu Sapi Menurut Provinsi (ton), 2020.xlsx",ton,kg
+produksi_telur_susu,2021,"Produksi Telur Unggas dan Susu Sapi Menurut Provinsi (ton), 2021.xlsx",ton,kg

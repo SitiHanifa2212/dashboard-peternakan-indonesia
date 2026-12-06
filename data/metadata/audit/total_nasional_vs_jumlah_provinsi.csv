@@ -1,0 +1,154 @@
+tabel,komoditas,tahun,jumlah_provinsi,sel_na,sel_tidak_tersedia,total_nasional_bps,selisih,selisih_persen,cocok
+populasi_ternak,Babi,2017,8260995.0,0,0,8260995.0,0.0,0.0,True
+populasi_ternak,Babi,2018,8254108.0,0,0,8254108.0,0.0,0.0,True
+populasi_ternak,Babi,2019,8541761.0,0,0,8541761.0,0.0,0.0,True
+populasi_ternak,Babi,2020,7622724.0,0,0,7622724.0,0.0,0.0,True
+populasi_ternak,Babi,2021,7178088.0,0,0,7178088.0,0.0,0.0,True
+populasi_ternak,Babi,2022,6748614.0,0,0,6748614.0,0.0,0.0,True
+populasi_ternak,Babi,2023,1408019.0,14,0,4245835.0,2837816.0,66.83764206569496,False
+populasi_ternak,Babi,2024,3650379.0,0,0,3650379.0,0.0,0.0,True
+populasi_ternak,Babi,2025,3773607.0,0,0,3773607.0,0.0,0.0,True
+populasi_ternak,Domba,2017,17142498.0,0,0,17142498.0,0.0,0.0,True
+populasi_ternak,Domba,2018,17611392.0,0,0,17611392.0,0.0,0.0,True
+populasi_ternak,Domba,2019,17833732.0,0,0,17833732.0,0.0,0.0,True
+populasi_ternak,Domba,2020,17523689.0,0,0,17523689.0,0.0,0.0,True
+populasi_ternak,Domba,2021,15636251.0,0,0,15636251.0,0.0,0.0,True
+populasi_ternak,Domba,2022,14063214.0,0,0,14063214.0,0.0,0.0,True
+populasi_ternak,Domba,2023,1631234.0,14,0,4358322.0,2727088.0,62.571971506465104,False
+populasi_ternak,Domba,2024,9034816.0,0,0,9034816.0,0.0,0.0,True
+populasi_ternak,Domba,2025,9148928.0,0,0,9148928.0,0.0,0.0,True
+populasi_ternak,Kambing,2017,18208017.0,0,0,18208017.0,0.0,0.0,True
+populasi_ternak,Kambing,2018,18306476.0,0,0,18306476.0,0.0,0.0,True
+populasi_ternak,Kambing,2019,18463115.0,0,0,18463115.0,0.0,0.0,True
+populasi_ternak,Kambing,2020,18689711.0,0,0,18689711.0,0.0,0.0,True
+populasi_ternak,Kambing,2021,18904347.0,0,0,18904347.0,0.0,0.0,True
+populasi_ternak,Kambing,2022,18560835.0,0,0,18560835.0,0.0,0.0,True
+populasi_ternak,Kambing,2023,3806120.0,20,0,14374014.0,10567894.0,73.52082723726302,False
+populasi_ternak,Kambing,2024,15438852.0,0,0,15438852.0,0.0,0.0,True
+populasi_ternak,Kambing,2025,15824305.0,0,0,15824305.0,0.0,0.0,True
+populasi_ternak,Kerbau,2017,1321904.0,0,0,1321904.0,0.0,0.0,True
+populasi_ternak,Kerbau,2018,894278.0,0,0,894278.0,0.0,0.0,True
+populasi_ternak,Kerbau,2019,1133815.0,0,0,1133815.0,0.0,0.0,True
+populasi_ternak,Kerbau,2020,1154226.0,0,0,1154226.0,0.0,0.0,True
+populasi_ternak,Kerbau,2021,1143189.0,0,0,1143189.0,0.0,0.0,True
+populasi_ternak,Kerbau,2022,1088483.0,0,0,1088483.0,0.0,0.0,True
+populasi_ternak,Kerbau,2023,453258.0,0,0,453258.0,0.0,0.0,True
+populasi_ternak,Kerbau,2024,730840.0,0,0,730840.0,0.0,0.0,True
+populasi_ternak,Kerbau,2025,755468.0,0,0,755468.0,0.0,0.0,True
+populasi_ternak,Kuda,2017,409122.0,0,0,409122.0,0.0,0.0,True
+populasi_ternak,Kuda,2018,377929.0,0,0,377929.0,0.0,0.0,True
+populasi_ternak,Kuda,2019,374566.0,0,0,374566.0,0.0,0.0,True
+populasi_ternak,Kuda,2020,384109.0,0,0,384109.0,0.0,0.0,True
+populasi_ternak,Kuda,2021,382014.0,0,0,382014.0,0.0,0.0,True
+populasi_ternak,Kuda,2022,367302.0,0,0,367302.0,0.0,0.0,True
+populasi_ternak,Kuda,2023,5163.0,18,0,69868.0,64705.0,92.610350947501,False
+populasi_ternak,Kuda,2024,139680.0,0,0,139680.0,0.0,0.0,True
+populasi_ternak,Kuda,2025,142023.0,0,0,142023.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2017,540441.0,0,0,540441.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2018,581822.0,0,0,581822.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2019,565001.0,0,0,565001.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2020,568000.0,0,0,568000.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2021,582169.0,0,0,582169.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2022,507075.0,0,0,507075.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2023,464021.0,0,0,464021.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2024,490592.0,0,0,490592.0,0.0,0.0,True
+populasi_ternak,Sapi Perah,2025,499360.0,0,0,499360.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2017,16429102.0,0,0,16429102.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2018,16432945.0,0,0,16432945.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2019,16930025.0,0,0,16930025.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2020,17440393.0,0,0,17440393.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2021,17977214.0,0,0,17977214.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2022,17602538.0,0,0,17602538.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2023,10828733.0,0,0,10828733.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2024,13268492.0,0,0,13268492.0,0.0,0.0,True
+populasi_ternak,Sapi Potong,2025,13549850.0,0,0,13549850.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2017,299701400.0,0,0,299701400.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2018,300977882.0,0,0,300977882.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2019,301761386.0,0,0,301761386.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2020,305444937.0,0,0,305444937.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2021,306391596.0,0,0,306391596.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2022,308601685.0,0,0,308601685.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2023,1890389.0,31,0,99047639.0,97157250.0,98.09143456715813,False
+populasi_unggas,Ayam Buras,2024,169202953.0,0,0,169202953.0,0.0,0.0,True
+populasi_unggas,Ayam Buras,2025,171085467.0,0,0,171085467.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2017,2922538814.0,0,0,2922538814.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2018,3136791758.0,0,0,3136791758.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2019,3165123497.0,0,0,3165123497.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2020,2915536631.0,0,0,2915536631.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2021,2889207954.0,0,0,2889207954.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2022,3114027615.0,0,0,3114027615.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2023,3189381779.0,0,0,3189381779.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2024,3205416538.0,0,1,3205416538.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Pedaging,2025,3323003798.0,0,1,3323003798.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2017,374777578.0,0,0,374777578.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2018,323645832.0,0,0,323645832.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2019,336447044.0,0,0,336447044.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2020,345086862.0,0,0,345086862.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2021,386125709.0,0,0,386125709.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2022,379279968.0,0,0,379279968.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2023,410168774.0,0,0,410168774.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2024,415330469.0,0,1,415330469.0,0.0,0.0,True
+populasi_unggas,Ayam Ras Petelur,2025,426122209.0,0,1,426122209.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2017,57557451.0,0,0,57557451.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2018,59551713.0,0,0,59551713.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2019,57229088.0,0,0,57229088.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2020,56569977.0,0,0,56569977.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2021,56569983.0,0,0,56569983.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2022,56728470.0,0,0,56728470.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2023,1344477.0,25,0,33436633.0,32092156.0,95.97902994598769,False
+populasi_unggas,Itik dan Itik Manila,2024,43902070.0,0,0,43902070.0,0.0,0.0,True
+populasi_unggas,Itik dan Itik Manila,2025,45330236.0,0,0,45330236.0,0.0,0.0,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2017,3175853.02,0,0,3175853.0,-0.02000000001862645,-6.297520703453986e-07,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2018,3409558.0,0,0,3409558.0,0.0,0.0,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2019,3495090.53,0,0,3495090.53,0.0,0.0,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2020,3219116.97,0,0,3219117.0,0.029999999795109034,9.319325701771334e-07,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2021,3185698.48,0,0,3185698.48,0.0,0.0,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2022,3765573.1,0,0,3765573.09,-0.01000000024214387,-2.6556383326352776e-07,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2023,3997682.6999999997,0,0,3997652.7,-29.99999999953434,-0.0007504403771626869,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2024,3905397.45,0,0,3905397.45,0.0,0.0,True
+produksi_daging_ayam_ras_pedaging,Daging Ayam Ras Pedaging,2025,4061174.27,0,0,4061174.27,0.0,0.0,True
+produksi_daging_sapi,Daging Sapi,2017,486319.65,0,0,486319.65,0.0,0.0,True
+produksi_daging_sapi,Daging Sapi,2018,497971.73,0,0,497971.7,-0.029999999969732016,-6.024438732107069e-06,True
+produksi_daging_sapi,Daging Sapi,2019,504802.31,0,0,504802.29,-0.02000000001862645,-3.961947165221151e-06,True
+produksi_daging_sapi,Daging Sapi,2020,453418.45,0,0,453418.44,-0.010000000009313226,-2.205468310753578e-06,True
+produksi_daging_sapi,Daging Sapi,2021,487802.2,0,0,487802.21,0.010000000009313226,2.0500112144455487e-06,True
+produksi_daging_sapi,Daging Sapi,2022,498923.17,0,0,498923.14,-0.029999999969732016,-6.012950205062049e-06,True
+produksi_daging_sapi,Daging Sapi,2023,503506.6,0,0,503506.8,0.20000000001164153,3.972140992170146e-05,True
+produksi_daging_sapi,Daging Sapi,2024,470209.73,0,0,470209.73,0.0,0.0,True
+produksi_daging_sapi,Daging Sapi,2025,499149.97,0,0,499149.96,-0.009999999951105565,-2.0034059405925954e-06,True
+produksi_telur_susu,Susu Sapi Perah,2017,928108.132,0,0,928108.132,0.0,0.0,True
+produksi_telur_susu,Susu Sapi Perah,2018,951003.9530000001,0,0,951003.953,-1.1641532182693481e-10,-1.2241307878867967e-14,True
+produksi_telur_susu,Susu Sapi Perah,2019,944537.079,0,0,944537.079,0.0,0.0,True
+produksi_telur_susu,Susu Sapi Perah,2020,946912.808,0,0,946912.8080000001,1.1641532182693481e-10,1.229419655573344e-14,True
+produksi_telur_susu,Susu Sapi Perah,2021,946388.16803,0,0,1892776.33606,946388.16803,50.0,False
+produksi_telur_susu,Susu Sapi Perah,2022,824273.1842700001,0,0,824273.18427,-1.1641532182693481e-10,-1.4123390648700476e-14,True
+produksi_telur_susu,Susu Sapi Perah,2023,787374.38207,0,0,787374.38207,0.0,0.0,True
+produksi_telur_susu,Susu Sapi Perah,2024,809038.7310500001,0,0,809038.73105,-1.1641532182693481e-10,-1.4389338527198417e-14,True
+produksi_telur_susu,Susu Sapi Perah,2025,820874.81971,0,0,820874.8197100001,1.1641532182693481e-10,1.4181860501953537e-14,True
+produksi_telur_susu,Telur Ayam Buras,2017,221000.276,0,0,221000.276,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2018,212341.846,0,0,212341.846,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2019,246691.744,0,0,246691.744,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2020,358861.509,0,0,358861.509,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2021,368696.46548,0,0,368696.46548,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2022,389271.75836000004,0,0,389271.75836000004,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2023,214727.11102,0,0,214727.11102,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Buras,2024,273089.76867,0,0,273089.76967,0.0009999999892897904,3.661799526573933e-07,True
+produksi_telur_susu,Telur Ayam Buras,2025,272903.28644,0,0,272903.28844,0.001999999978579581,7.328603440479601e-07,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2017,4632834.099,0,0,4632834.099,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2018,4680785.523,0,0,4680785.523,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2019,4752775.171,0,0,4752775.171,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2020,5140164.600000001,0,0,5140164.600000001,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2021,5155997.64799,0,0,5155997.648,9.999610483646393e-06,1.9394133136436203e-10,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2022,5579246.0,0,0,5579246.0,0.0,0.0,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2023,6116074.70899,0,0,6116074.71498,0.005989999510347843,9.793862549907438e-08,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2024,6134538.99015,0,0,6134538.992149999,0.0019999993965029716,3.2602277026232136e-08,True
+produksi_telur_susu,Telur Ayam Ras Petelur,2025,6313544.83993,0,0,6313544.839930001,9.313225746154785e-10,1.4751183340384802e-14,True
+produksi_telur_susu,Telur Itik,2017,302696.11500000005,0,0,302696.115,-5.820766091346741e-11,-1.9229735047464155e-14,True
+produksi_telur_susu,Telur Itik,2018,306535.911,0,0,306535.911,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2019,294013.174,0,0,294013.174,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2020,316950.525,0,0,316950.525,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2021,344470.11925,0,0,344470.11925,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2022,349356.20519,0,0,349356.20519,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2023,228516.74727000002,0,0,228516.74727000002,0.0,0.0,True
+produksi_telur_susu,Telur Itik,2024,280164.00274,0,0,280163.99674000003,-0.005999999993946403,-2.141602798276243e-06,True
+produksi_telur_susu,Telur Itik,2025,290002.09138,0,0,290002.08638,-0.005000000004656613,-1.7241255285677276e-06,True

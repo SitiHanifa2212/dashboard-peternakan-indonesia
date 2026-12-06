@@ -1,0 +1,22 @@
+[project]
+name = "peternakan-dashboard"
+version = "1.0.0"
+description = "Dashboard visualisasi data peternakan Indonesia 2017-2025 (data BPS)"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["modules"]
+
+[tool.ruff.lint.per-file-ignores]
+# skrip & tes menambahkan root proyek ke sys.path sebelum mengimpor modules/
+"scripts/*" = ["E402"]
+"tests/*" = ["E402"]
+# templat laporan Markdown berisi kalimat panjang
+"scripts/audit_dataset.py" = ["E402", "E501"]

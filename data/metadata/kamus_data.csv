@@ -1,0 +1,26 @@
+kolom,definisi
+tabel,Nama tabel sumber BPS (lihat data/metadata/sumber_data.csv)
+kelompok,"Kelompok indikator: Populasi Ternak, Populasi Unggas, Produksi Telur, Produksi Susu, Produksi Daging"
+komoditas,Nama komoditas yang sudah diselaraskan antar-tahun
+komoditas_asli,Nama komoditas persis seperti di file BPS (berubah pada unggas mulai 2023)
+provinsi,Nama provinsi baku (38 provinsi)
+provinsi_34,"Provinsi induk sebelum pemekaran Papua 2022, untuk perbandingan deret waktu"
+wilayah,Kelompok pulau/wilayah
+tahun,Tahun data
+nilai,Nilai numerik dalam satuan baku. Kosong (NaN) bila BPS tidak menyediakan angka
+satuan,Satuan baku: ekor (populasi) atau ton (produksi; kg sudah dibagi 1.000)
+status_nilai,"tersedia | tanda_strip (–) | na_kerahasiaan (NA, ST2023) | tidak_tersedia (...) | nol_dicurigai"
+angka_sementara,True bila angka di file BPS diberi tanda (*)
+periode_metode,pra_ST2023 (<=2022) atau pasca_ST2023 (>=2023)
+segmen_seri,Segmen deret waktu. Pertumbuhan hanya boleh dihitung di dalam satu segmen
+terdampak_st2023,True bila deret komoditas terputus oleh Sensus Pertanian 2023
+flag_anomali,Keterangan lonjakan antar-tahun yang mencurigakan (nilai TIDAK diubah)
+teks_asli,Isi sel persis seperti di file BPS
+satuan_asli,Satuan di header file BPS
+file_sumber,Nama file mentah asal nilai
+sumber_nilai,(nasional) asal angka nasional yang dipakai: total BPS atau jumlah provinsi
+total_bps,(nasional) angka baris INDONESIA di file BPS
+jumlah_provinsi,(nasional) jumlah nilai seluruh provinsi
+selisih_persen,(nasional) (total_bps - jumlah_provinsi) / total_bps x 100
+sel_terisi,(nasional) jumlah provinsi yang memiliki angka
+sel_na,(nasional) jumlah provinsi bertanda NA
