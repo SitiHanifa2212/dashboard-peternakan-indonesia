@@ -1,0 +1,10 @@
+# Lingkungan Python
+.venv/
+__pycache__/
+*.pyc
+
+# Berkas sementara
+.DS_Store
+Thumbs.db
+*.zip
+.ruff_cache/
