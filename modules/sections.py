@@ -33,7 +33,7 @@ def _tabel(judul: str, df: pd.DataFrame, **kwargs) -> None:
 def banner(prov: pd.DataFrame, f: Filter) -> None:
     tahun = da.daftar_tahun(prov)
     ui.banner(
-        judul=f"Peta Peternakan Indonesia {tahun[0]}–{da.label_tahun(tahun[-1])}",
+        judul=f"Peta Peternakan Indonesia {tahun[0]}–{tahun[-1]}",
         subjudul=(
             "Di mana ternak dipelihara, di mana pangan hewani diproduksi, dan bagaimana perkembangannya di "
             "38 provinsi. Data resmi Badan Pusat Statistik yang telah diaudit: perubahan metode Sensus Pertanian "

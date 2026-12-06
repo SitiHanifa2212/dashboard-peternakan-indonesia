@@ -1,4 +1,4 @@
-"""Dashboard Peternakan Indonesia 2017–2025*.
+"""Dashboard Peternakan Indonesia 2017–2025.
 
 Jalankan dari folder proyek:
     python -m streamlit run app.py
@@ -8,7 +8,6 @@ Logika ada di modules/, berkas ini hanya menyusun halaman.
 """
 
 from __future__ import annotations
-
 import streamlit as st
 
 from modules import data_analysis as da
